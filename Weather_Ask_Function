@@ -8,13 +8,13 @@ def ask_weather():
         ask_weather()
     else:
         if weather == "sunny":
-            print("It's a beautiful day! Don't forget your sunglasses. \n")
+            print("Don't forget your sunglasses. \n")
         elif weather == "rainy":
-            print("Don't forget your umbrella! Stay dry out there. \n")
+            print("Don't forget your umbrella!\n")
         elif weather == "cloudy":
-            print("It might be a bit gloomy today, but it's still a good day to go outside. \n")
+            print("Remember your coat! \n")
         elif weather == "snowy":
-            print("It's a winter wonderland! Make sure to bundle up and enjoy the snow. \n")
+            print("Don't forget your coat and gloves! \n")
         return 
     
 ask_weather()
