@@ -1,0 +1,20 @@
+def ask_weather():
+    weather = input(f"What is the weather like today? \n")
+    options = ["sunny", "rainy", "cloudy", "snowy"]
+    if weather not in options:
+        for _ in range(100):
+            print (" ")
+        print(f"Please enter a valid weather condition: sunny, rainy, cloudy, or snowy. \n")
+        ask_weather()
+    else:
+        if weather == "sunny":
+            print("It's a beautiful day! Don't forget your sunglasses. \n")
+        elif weather == "rainy":
+            print("Don't forget your umbrella! Stay dry out there. \n")
+        elif weather == "cloudy":
+            print("It might be a bit gloomy today, but it's still a good day to go outside. \n")
+        elif weather == "snowy":
+            print("It's a winter wonderland! Make sure to bundle up and enjoy the snow. \n")
+        return 
+    
+ask_weather()
